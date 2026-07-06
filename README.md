@@ -3,7 +3,7 @@
 A Python autonomous AI agent that accepts natural language requests, creates its own execution plan, executes each step, and produces a polished Microsoft Word (`.docx`) document.
 
 ## Quick Start
-
+ 
 ```bash
 python -m venv venv
 venv\Scripts\activate
