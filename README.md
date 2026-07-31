@@ -22,7 +22,7 @@ OPENAI_API_KEY=sk-your-key-here
 OPENAI_MODEL=gpt-4o-mini
 ```
 
-Tests use `mock` automatically (no API key needed for `pytest`).
+Tests use `mock`  automatically (no API key needed for `pytest`).
 
 ## API
 
